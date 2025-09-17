@@ -1,0 +1,159 @@
+<!DOCTYPE html><html lang="si">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>👻 Ghost Aviator — Neon Luxury Signal (Online)</title>
+  <meta name="description" content="Original Aviator 70%+ Sri Lanka Best — SAFE / MID / AVOID direct live signals with neon luxury UI. Logic is hidden/obfuscated. Single-file deploy." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#070b12;--panel:#0b1220;--ink:#e8fbff;--muted:#9ec7da;--line:#13243a;
+      --cyan:#18ffc6;--blue:#19e3ff;--mag:#a855f7;--pink:#ff68d3;--amber:#ffb703;--red:#ff5a5f;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;background:radial-gradient(1200px 600px at 10% -10%,rgba(25,227,255,.12),transparent 60%),
+                          radial-gradient(1200px 600px at 110% 10%,rgba(168,85,247,.10),transparent 60%),
+                          #070b12;color:var(--ink);font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+    .wrap{max-width:1040px;margin:26px auto;padding:0 16px;position:relative}.ghost{position:absolute;top:-6px;right:8px;width:92px;height:92px;opacity:.25;filter:drop-shadow(0 6px 18px rgba(255,255,255,.25));pointer-events:none}
+.ghost svg{width:100%;height:100%}
+
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:46px;height:46px;border-radius:14px;background:
+  conic-gradient(from 210deg at 60% 40%,var(--blue),transparent 35%),
+  radial-gradient(60px 40px at 36% 28%,var(--blue),transparent 60%),
+  linear-gradient(180deg,var(--cyan),#0affc2);
+  box-shadow:0 0 40px rgba(25,227,255,.35),0 0 80px rgba(24,255,198,.15) inset}
+h1{margin:0;font:800 22px/1 Orbitron,Inter,sans-serif;letter-spacing:.6px;color:#d7fff6}
+.clock{font:700 13px/1 Inter;color:var(--muted)}
+
+.card{position:relative;background:linear-gradient(180deg,rgba(15,24,40,.92),rgba(7,12,20,.92));
+  border:1px solid var(--line);border-radius:20px;padding:16px;box-shadow:0 14px 36px rgba(0,0,0,.5),
+  0 0 0 1px rgba(24,255,198,.03) inset}
+
+.card::before{content:"";position:absolute;inset:-1px;border-radius:22px;
+  background:conic-gradient(from 120deg,var(--blue),transparent 25%,var(--mag),transparent 50%,var(--cyan),transparent 75%,var(--pink));
+  filter:blur(16px);opacity:.25;z-index:-1}
+
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(13,20,34,.65)}
+.stack{display:flex;flex-direction:column;gap:12px}
+
+label{font-size:12px;color:var(--muted)}
+input,textarea,select{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:#0b1321;color:var(--ink)}
+textarea{min-height:100px;resize:vertical}
+
+button{cursor:pointer;border:1px solid var(--line);background:linear-gradient(180deg,#0e1624,#0b111a);color:var(--ink);
+        padding:10px 14px;border-radius:14px;font-weight:800;letter-spacing:.2px}
+button:hover{border-color:#2a4a63}
+.btn-accent{background:linear-gradient(180deg,#10f1cb,#0ad8b8);color:#00221a;border:none;
+            box-shadow:0 10px 28px rgba(8,216,184,.32)}
+.btn-ghost{background:transparent;border:1px dashed #2c5673;color:#9feafc}
+
+.signal{position:relative;border:1px solid #15314a;background:linear-gradient(180deg,#0c1522,#0a111a);
+        border-radius:16px;padding:14px;display:flex;align-items:center;justify-content:space-between;gap:10px;
+        box-shadow:0 0 0 1px rgba(25,227,255,.05) inset, 0 8px 22px rgba(0,0,0,.4)}
+.signal:before,.signal:after{content:"";position:absolute;width:80px;height:80px;border-radius:16px;filter:blur(14px);opacity:.35;pointer-events:none}
+.signal:before{left:-20px;top:-20px;background:radial-gradient(60px 60px at 50% 50%,rgba(24,255,198,.55),transparent 70%)}
+.signal:after{right:-20px;bottom:-20px;background:radial-gradient(60px 60px at 50% 50%,rgba(168,85,247,.55),transparent 70%)}
+
+.signal h3{margin:0;font:800 16px/1.25 Orbitron;color:#eafffb;text-shadow:0 0 10px rgba(25,227,255,.28)}
+.meta{font:600 12px/1.5 Inter;color:#9ed6ea}
+.tag{padding:6px 10px;border-radius:999px;font:900 11px/1 Inter;letter-spacing:.4px}
+.SAFE{background:rgba(24,255,198,.18);color:#00f7c4;border:1px solid rgba(24,255,198,.36)}
+.MID{background:rgba(25,227,255,.16);color:#7fe9ff;border:1px solid rgba(25,227,255,.36)}
+.AVOID{background:rgba(255,90,95,.12);color:#ff9aa0;border:1px solid rgba(255,90,95,.36)}
+
+.lux{background:linear-gradient(90deg,rgba(24,255,198,.12),rgba(168,85,247,.12));height:1px;border:none}
+
+.toast{position:fixed;right:16px;bottom:16px;padding:10px 12px;border-radius:12px;background:#0b121b;border:1px solid #183047;color:#cff9ff;box-shadow:0 8px 20px rgba(0,0,0,.35);opacity:0;transform:translateY(10px);transition:.25s}
+.toast.show{opacity:1;transform:translateY(0)}
+
+.pill .ghost-icon{width:32px;height:32px;opacity:.8}
+.pill .ghost-icon svg{width:100%;height:100%}
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="ghost" aria-hidden="true">
+      <svg viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M64 12c-23 0-42 18-42 41v40c0 8 8 11 13 7 7-5 12 2 17 2s10-7 17-2c6 4 13 1 13-7V53c0-23-18-41-42-41Z" fill="#fff"/>
+        <circle cx="48" cy="58" r="7" fill="#0b1220"/>
+        <circle cx="80" cy="58" r="7" fill="#0b1220"/>
+        <path d="M46 81c4 4 10 6 18 6s14-2 18-6" stroke="#0b1220" stroke-width="6" stroke-linecap="round"/>
+      </svg>
+    </div><header>
+  <div class="brand">
+    <div class="logo" aria-hidden="true"></div>
+    <h1>GHOST AVIATOR — Neon Luxury Online Signal</h1>
+  </div>
+  <div class="clock" id="clock">--:-- — Asia/Colombo</div>
+</header>
+
+<section class="card stack">
+  <div class="row">
+    <div class="pill ghost-icon">
+      <svg viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M64 12c-23 0-42 18-42 41v40c0 8 8 11 13 7 7-5 12 2 17 2s10-7 17-2c6 4 13 1 13-7V53c0-23-18-41-42-41Z" fill="#fff"/>
+        <circle cx="48" cy="58" r="7" fill="#0b1220"/>
+        <circle cx="80" cy="58" r="7" fill="#0b1220"/>
+        <path d="M46 81c4 4 10 6 18 6s14-2 18-6" stroke="#0b1220" stroke-width="6" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <label class="pill" style="cursor:pointer"><input id="showSec" type="checkbox"/> Seconds</label>
+    <label class="pill" style="cursor:pointer"><input id="snapFixed" type="checkbox" checked/> Fixed minutes snap</label>
+  </div>
+  <hr class="lux"/>
+  <div class="row">
+    <div style="flex:1;min-width:260px">
+      <label>Minutes / Times (each line or comma). Examples: <i>21:51, 21:52, 12:54</i></label>
+      <textarea id="minutesInput" placeholder="21:51\n\n21:52 12:54 21:55"></textarea>
+    </div>
+    <div style="flex:1;min-width:240px">
+      <label>Notes (optional)</label>
+      <textarea id="notes" placeholder="e.g. Sri Lanka best window, use bankroll control"></textarea>
+    </div>
+  </div>
+  <div class="row">
+    <button id="btnGen" class="btn-accent">👻 Generate Signals</button>
+    <button id="btnCopy" class="btn-ghost">Copy</button>
+    <button id="btnClear" class="btn-ghost">Clear</button>
+    <div class="pill">Asia/Colombo • Live <span id="nowSnap" style="margin-left:6px;color:#c5f7ff"></span></div>
+  </div>
+</section>
+
+<section id="out" class="stack" style="margin-top:14px"></section>
+
+  </div>  <div id="toast" class="toast">Copied</div>
+  <audio id="ding" preload="auto">
+    <source src="data:audio/mp3;base64,//uQZAAAAAAAAAAAAAAAAAAAA..." type="audio/mp3">
+  </audio>  <script>
+    const $=id=>document.getElementById(id), P=n=>n.toString().padStart(2,'0'), TZ='Asia/Colombo';
+    const nC=()=>new Date(new Date().toLocaleString('en-US',{timeZone:TZ}));
+    function setClock(){const d=nC(); $('clock').textContent=`${P(d.getHours())}:${P(d.getMinutes())} — Asia/Colombo`; $('nowSnap').textContent=`${P(d.getHours())}:${P(d.getMinutes())}`;} setClock(); setInterval(setClock,15_000);
+    function toast(m){const t=$('toast'); t.textContent=m; t.classList.add('show'); setTimeout(()=>t.classList.remove('show'),1200)}
+
+    (function(){
+      const e=a=>a.split(/[\n,\s]+/).map(t=>t.trim()).filter(Boolean).map(t=>{if(/^\d{1,2}:\d{2}$/.test(t)){let [h,m]=t.split(':').map(v=>parseInt(v,10));return{h:h%24,m:m%60}}let m=parseInt(t,10);if(!isNaN(m))return{h:null,m:m%60};return null}).filter(Boolean);
+      const z=(d)=>{const s=$('showSec').checked;return `${P(d.getHours())}:${P(d.getMinutes())}${s?`:${P(d.getSeconds())}`:''}`};
+      const F=[3,6,18,19,21,32,34,39,42,47,52,54,57];
+      const C=(m)=>F.includes(m)?'SAFE':(F.some(v=>Math.abs(v-m)===1)?'MID':'AVOID');
+      const S=(dt)=>{const d=new Date(dt),x=d.getMinutes();const nx=F.find(v=>v>x); if(nx!==undefined){d.setMinutes(nx,0,0)}else{d.setHours(d.getHours()+1,F[0],0,0)} return d};
+      const H=s=>{let h=5381; for(let i=0;i<s.length;i++){h=((h<<5)+h)+s.charCodeAt(i); h|=0} return Math.abs(h)};
+      const p=(g,k)=>{const h=H(k); if(g==='SAFE')return (7+(h%9))+"x"; if(g==='MID')return (6+(h%4))+"x"; return null};
+      const b=(g,k)=>{const h=H('b'+k),lo=5+(h%3),hi=lo+(2+(h%3)); return `${lo}–${Math.min(10,hi)}x`};
+
+      function miniGhost(){
+        return `<div class='ghost-icon'><svg viewBox='0 0 128 128' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M64 12c-23 0-42 18-42 41v40c0 8 8 11 13 7 7-5 12 2 17 2s10-7 17-2c6 4 13 1 13-7V53c0-23-18-41-42-41Z' fill='#fff'/><circle cx='48' cy='58' r='7' fill='#0b1220'/><circle cx='80' cy='58' r='7' fill='#0b1220'/><path d='M46 81c4 4 10 6 18 6s14-2 18-6' stroke='#0b1220' stroke-width='6' stroke-linecap='round'/></svg></div>`;
+      }
+
+      function gen(it){
+        const base=nC();
+        let t;if(it.h===null){t=new Date(base); t.setMinutes(it.m,0,0); if(t.getTime()<=base.getTime())t.setHours(t.getHours()+1)} else {t=new Date(base); t.setHours(it.h,it.m,0,0); if(t.getTime()<=base.getTime())t.setDate(t.getDate()+1)}
+        if($('snapFixed').checked) t=S(t);
+        const tag=C(t.getMinutes()), key=z(t)+"|"+tag, pri=p(tag,key), bkAt=new Date(t.getTime()+180000), bk=b(tag,key), en=(tag==='SAFE'?'Direct':(tag==='MID'?'Skip 1':'—'));
+        const box=document.createElement('div'); box.className='signal';
+        let head,meta; if(tag==='AVOID'){const alt=S(t); head=`${z(t)} — ⛔ AVOID`; meta=`Use ${z(alt)} instead — 8–11x window (Direct – Safe)`}
+        else{const sf=(tag==='SAFE'&&parseInt(pri)<10)?'Safe':(tag==='SAFE'?'
